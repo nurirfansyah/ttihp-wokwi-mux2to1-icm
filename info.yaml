@@ -17,7 +17,7 @@ project:
 pinout:
   # Inputs
   ui[0]: "I[0]"
-  ui[1]: "I[1}"
+  ui[1]: "I[1]"
   ui[2]: "S"
   ui[3]: ""
   ui[4]: ""
